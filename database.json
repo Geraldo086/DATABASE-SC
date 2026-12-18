@@ -1,0 +1,13 @@
+{
+  "owner": "GeraldoOfficialku",
+  "database": {
+    "users": [],
+    "premium": [],
+    "admin": [],
+    "banned": [],
+    "settings": {
+      "maintenance": false,
+      "version": "1.0.0"
+    }
+  }
+}
